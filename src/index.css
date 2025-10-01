@@ -1,0 +1,97 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --mol-primary: #b8dae4;
+  --mol-dark: #060708;
+  --mol-ligth: #f0f0f0;
+}
+
+/* Header */
+header {
+  padding-bottom: 2rem;
+
+  #menu {
+    margin-top: 2rem;
+
+    ul {
+      display: flex;
+      list-style: none;
+      justify-content: center;
+      gap: 1rem;
+    }
+
+    a {
+      display: inline-block;
+      color: var(--mol-dark);
+      text-decoration: none;
+      padding: 0.5rem 0.75rem;
+
+      &.active {
+        background-color: var(--mol-primary);
+      }
+    }
+  }
+}
+
+.alert {
+
+  &.danger {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+    padding: 0.75rem 1.25rem;
+    margin-bottom: 1rem;
+    border-radius: 0.25rem;
+  }
+}
+
+/* Main */
+main {
+  min-height: 50vh;
+  background-image: url('/img/background.jpg');
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Footer */
+footer {
+  background-image: url('/img/mountains.jpg');
+  background-repeat: no-repeat;
+  background-position: bottom;
+  padding-bottom: 2rem;
+  padding-top: 4rem;
+
+  .list-unstyled {
+    list-style: none;
+  }
+
+  .flex-container {
+    margin: 0 auto;
+    width: 80%;
+    max-width: 1200px;
+    display: flex;
+    padding-bottom: 4rem;
+
+    .col {
+      width: calc(100% / 3);
+    }
+  }
+
+  h3 {
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+  }
+
+  a {
+    font-size: 0.9rem;
+    text-decoration: none;
+    color: var(--mol-dark);
+    font-weight: 400;
+  }
+
+}
